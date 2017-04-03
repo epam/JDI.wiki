@@ -1,17 +1,5 @@
 # JDI UI Test Automation Framework
 
-| | C#.Net | Java |
-|---|---|---|
-|CI|[![Build status](https://ci.appveyor.com/api/projects/status/98p7dbaiggwp7ilh?svg=true)](https://ci.appveyor.com/project/elv1s42/jdi-m0fd6)|[![Build Status](https://travis-ci.org/epam/JDI.svg?branch=master)](https://travis-ci.org/epam/JDI)|
-|Package|[![NuGet Version](https://img.shields.io/nuget/v/JDI.UICore.svg)](https://www.nuget.org/packages/JDI.UICore)|[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.epam.jdi/jdi-commons/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.epam.jdi/jdi-uitest-web)|
-
-[![License](https://img.shields.io/badge/license-GPLv3-blue.svg)](http://www.gnu.org/licenses/gpl-3.0.html)
-[![stackoverflow](https://img.shields.io/badge/stackoverflow-jdiframework-orange.svg?style=flat)](http://stackoverflow.com/questions/tagged/jdiframework)
-
-Copyright (c) 2016, EPAM Systems
-
-License: GPL v3. [GPL License](http://www.gnu.org/licenses)
-
 ## First step: just download this [Simple Java example project](https://github.com/epam/JDI-Examples/archive/master.zip) and run test
 1. Click Link. Unpack zip
 2. Open project (Double click on pom.xml (if it is not setup to open with Idea by default setup this))
