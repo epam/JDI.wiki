@@ -1,1 +1,17 @@
-test
+1. Simple elements
+ * [[Button|Button_Page]]
+ * [[Radio button|RadioButton_Page]]
+ * [[Check box|CheckBox_Page]]
+ * [[Split button|SplitButton_Page]]
+ * [[Cycle button|CycleButton_Page]]
+ * [[Slider|Slider_Page]]
+ * [[List box|ListBox_Page]]
+ * [[Spinner|Spinner_Page]]
+ * [[Drop-down list|DropDownList_Page]]
+ * [[Menu|Menu_Page]]
+ * [[Context menu|ContextMenu_Page]]
+ * [[Pie menu|PieMenu_Page]]
+ * [[Menu bar|MenuMar_Page]]
+ * [[Toolbar|Toolbar_Page]]
+ * [[Ribbon|Ribbon_Page]]
+ * [[Combo box|ComboBox_Page]]
