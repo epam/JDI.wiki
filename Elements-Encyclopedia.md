@@ -1,5 +1,5 @@
 1. Simple elements
- * [[Button|Button_Page]]
+ * [[Button|Button (UI Element)]]
  * [[Radio button|RadioButton_Page]]
  * [[Check box|CheckBox_Page]]
  * [[Split button|SplitButton_Page]]
