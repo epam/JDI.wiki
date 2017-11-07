@@ -1,6 +1,9 @@
 **TextField** – single-line field for various text input: ex. login, password, search criteria, etc.  
 
-![TextField](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=004a749d26ea44984ba2f60afd8e5664c&authkey=AaBbPtCWnBCkRqXkibB-d3Y&expiration=2017-11-14T14%3A18%3A27.000Z&e=f659b718d59143618a54d9f143640067)
+Example:
+
+
+![TextField](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/Textfield.png)
 
 |Method | Description | Return Type
 --- | --- | ---
