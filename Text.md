@@ -1,6 +1,9 @@
 **Text** is a combination of letters and textual symbols. When performing testing, text is used in most operations: when typing text into login-field, finding a button with some certain text in it, or checking if actual text matches expected one. 
 
-![Text](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=0ec76ad38e51d41539abe875b3fc218bc&authkey=AZucKhJ1Y35rXfA2wtXytn0&expiration=2017-11-14T14%3A04%3A15.000Z&e=99a1019875d9420a84fe14b089d0d35a)
+Example:
+
+
+![Text](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/Text.png)
 
 |Method | Description | Return Type
 --- | --- | ---
