@@ -3,6 +3,7 @@
  * [[CheckBox|CheckBox]]
  * [[DatePicker|DatePicker]]
  * [[FileInput|FileInput]]
+ * [[Image|Image]]
  * [[Label|Label]]
  * [[Link|Link]]
  * [[Text|Text]]
