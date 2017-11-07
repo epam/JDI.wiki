@@ -1,6 +1,9 @@
 All above stated entities are various implementations of the common idea of a complex element. In general, complex element may contain a number of nested simple elements, such as checkboxes, links, buttons, etc. JDI provides different names for each implementation, so you could programmatically describe actual web page’s content. Below provided are various examples of complex elements’ possible views.
 
-![Dropdown/Selector/RadioButtons/Tabs/Menu/ComboBox](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=057b1c20c0135404d8a2b0fc7190cef23&authkey=AZwLj_L_kh7NxmyjDlalN4s&expiration=2017-11-14T14%3A44%3A14.000Z&e=19a4e71f5e3142a2ad82a74ca4d0fa62)
+Example:
+
+
+![Dropdown/Selector/RadioButtons/Tabs/Menu/ComboBox](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/complexelements.png)
 
 Here is the list of available methods.
 
