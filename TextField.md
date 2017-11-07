@@ -5,6 +5,9 @@ Example:
 
 ![TextField](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/Textfield.png)
 
+Here is the list of available methods.
+
+
 |Method | Description | Return Type
 --- | --- | ---
 **input(String)**|Input text in textfield|void
