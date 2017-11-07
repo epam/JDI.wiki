@@ -5,6 +5,8 @@ Example:
 
 ![Text](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/Text.png)
 
+Here is the list of available methods.
+
 |Method | Description | Return Type
 --- | --- | ---
 **getText()**| Get element’s text|String
