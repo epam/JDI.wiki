@@ -5,6 +5,8 @@ Example:
 
 ![CheckList DropList](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/droplist.png)
 
+Here is the list of available methods.
+
 
 |Method | Description | Return Type
 --- | --- | ---
