@@ -1,6 +1,8 @@
 **DatePicker** – a type of text-field that only allows date-format input with separator-symbols, depending on the implementation, such as “.” and “/”, etc.
 
-![DataPicker](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=08ac1c399d0e04774b20f03e03317e73a&authkey=Ac5dZrzQW8NGqBX_sV5VLVo&expiration=2017-11-14T13%3A34%3A35.000Z&e=26a170bbacf84c6c905f8847f8e6c9a8)
+Example:
+
+![DataPicker](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/Calendar.png)
 
 JDI enables simple ways of interaction with text-fields, such as text input, text removal and cursor focus on chosen field.
 
