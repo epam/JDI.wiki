@@ -1,6 +1,9 @@
 **Link** – the element that specifies relationship between the current document and some external resource. Click on a link may lead to various events including download of a file and opening a new web-page in the same or new browser-tab.
 
-![Link](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=0da04980563cf4823942343fc98d3b5b1&authkey=ASPbWN-0xbi-_dUsBiP2-i4&expiration=2017-11-14T13%3A53%3A30.000Z&e=e3f4541e2e97459c816165b70b980b16)
+Example:
+
+
+![Link](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/links.png)
 
 |Method | Description | Return Type
 --- | --- | ---
