@@ -1,6 +1,9 @@
 **CheckLists** and **DropLists** are complex elements, which allow users perform multi-selecting, checking and unchecking a number of options. For the sake of performance, JDI provides methods for operating with multiple elements, such as checkboxes and radio-buttons, which are nested in CheckLists and DropLists. Now there is no need to create check/uncheck methods for each element!
 
-![CheckList DropList](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=0b09e063026cf4ca4bc74b3e97085effc&authkey=Ac9GyIXMxFj1tGDRv8rf6uQ&expiration=2017-11-14T14%3A21%3A53.000Z&e=10f469754b7d4e638ca172139c54767b)
+Example:
+
+
+![CheckList DropList](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/droplist.png)
 
 
 |Method | Description | Return Type
