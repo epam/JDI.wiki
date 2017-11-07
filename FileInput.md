@@ -2,7 +2,10 @@
 
 Perhaps, it’s not widely utilized by users, but for needs of test automation, pasting a file-path is a more convenient way of uploading documents, than having to deal with system’s dialogue windows.
 
-![FileInput](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=0e66fc30d1615454ba9cea03bc3092ff6&authkey=ATcuWXN5rtCBNWgc2gCd08Y&expiration=2017-11-14T13%3A41%3A43.000Z&e=1a11deaf830343999a6739ea117d92bf)
+Example:
+
+
+![FileInput](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/fileupload.png)
 
 JDI enables simple ways of interaction with text-fields, such as text input, text removal and cursor focus on chosen field.
 
