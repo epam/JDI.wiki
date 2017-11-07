@@ -1,1 +1,0 @@
-**CheckBox **– the element that allows user to make a binary choice, and thus, it may be put into one of the two states: checked or unchecked.
