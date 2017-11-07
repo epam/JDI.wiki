@@ -1,5 +1,5 @@
 ###  Common elements
- * [[CheckBox|Checkbox]]
+ * [[CheckBox|CheckBox]]
  * [[Button|Button]]
  * [[Label|Label]]
  * [[Link|Link]]
