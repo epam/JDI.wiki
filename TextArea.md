@@ -7,6 +7,8 @@ Example:
 
 As TextArea can hold more than one line of text, JDI provides convenient ways of operating with them, such as adding new lines, or getting the whole text.
 
+Here is the list of available methods.
+
 |Method | Description | Return Type
 --- | --- | ---
 **inputLines(String…)**|Clear textarea and Input several lines of text in textarea |void
