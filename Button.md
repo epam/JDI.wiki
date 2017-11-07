@@ -2,7 +2,7 @@
 
 Example:
 
-![Button](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/Calendar.png)
+![Button](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/buttons.png)
 
 The actions available are limited by nature of buttons. In most cases, you will just wish to click on them.
 
