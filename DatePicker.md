@@ -6,6 +6,9 @@ Example:
 
 JDI enables simple ways of interaction with text-fields, such as text input, text removal and cursor focus on chosen field.
 
+Here is the list of available methods.
+
+
 |Method | Description | Return Type
 --- | --- | ---
 **input(String)**|Input text in textfield|void
