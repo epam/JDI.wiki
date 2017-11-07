@@ -2,7 +2,18 @@
 
 ![ComboBox](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=0c1a7c07e97f9494b85ae259c76e05343&authkey=AaB5ikdGa4Du5vmDhN9HBo0&expiration=2017-11-14T14%3A40%3A38.000Z&e=73ccf8fcffbc477fae83768548e06adc)
 
-Hence, the methods are the same as those for Dropdown, Tabs, Menu, etc. and TextField.
+Here is the list of available methods.
+
+|Method | Description | Return Type
+--- | --- | ---
+**select(TEnum) , select(String) , select(int)**|Select element with name (use enum/text/index) from list |void
+**getOptions() , getNames() , getValues()**| Get labels of all options|List<String>
+**getOptionsAsText()**|Get all options labels in one string separated with “; ” |String
+**getSelected()**|Get name of the selected element |String
+**getSelectedIndex()**| Get index of the selected element|Int
+**isSelected(TEnum) , isSelected(String) **|Is option (from enum/text/int) selected?  |boolean
+**waitSelected(TEnum) , waitSelected(String)**|Wait while option (from enum/text/int) selected. Returns false if this not happens |boolean
+**SetValue; HaveValue;**| _See methods by link_|
 
 Initialization of ComboBox:
 
