@@ -1,20 +1,18 @@
 ###  Common elements
- * [[CheckBox|CheckBox]]
  * [[Button|Button]]
- * [[Label|Label]]
- * [[Link|Link]]
- * [[TextField|TextField]]
+ * [[CheckBox|CheckBox]]
  * [[DatePicker|DatePicker]]
  * [[FileInput|FileInput]]
- * [[TextArea|TextArea]]
- * [[image|Image]]
+ * [[Label|Label]]
+ * [[Link|Link]]
  * [[Text|Text]]
+ * [[TextArea|TextArea]]
+ * [[TextField|TextField]]
 
 ###  Complex elements
- * [[Dropdown, Selector, RadioButtons, Tabs and Menu|Dropdown, Selector, RadioButtons, Tabs and Menu]]
  * [[CheckList and DropList|CheckList and DropList]]
  * [[ComboBox|ComboBox]]
-
+ * [[Dropdown, Selector, RadioButtons, Tabs and Menu|Dropdown, Selector, RadioButtons, Tabs and Menu]]
 These items will be updated soon.
 
  * [[Split button|SplitButton_Page]]
