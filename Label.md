@@ -4,6 +4,8 @@
 
 Labels and buttons are similar in scope of interactions with them, and thus labels and buttons have common set of methods. 
 
+Here is the list of available methods.
+
 |Method | Description | Return Type
 --- | --- | ---
 **click()**|Click on label |void
