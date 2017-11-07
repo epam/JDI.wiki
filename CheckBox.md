@@ -1,6 +1,9 @@
 **CheckBox** – the element that allows user to make a binary choice, and thus, it may be put into one of the two states: checked or unchecked.
 
-![CheckBox](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=1b6ff38860912441392517ee2658a262f&authkey=ATItete5-0ylw2-NA7j3ibk&expiration=2017-11-14T12%3A15%3A24.000Z&e=30488798077443b398cdd09163421ebe)
+Example:
+
+
+![CheckBox](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/checkbox.png)
 
 JDI provides the following methods, which enable interactions with checkboxes:
 
