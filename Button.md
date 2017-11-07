@@ -10,6 +10,8 @@ Also, sometimes you might want to get the text from the button.
 In JDI this can be easily done with a simple method 
 `getText()` that retrieves button text, no matter which tag of the element holds the text-value.  
 
+Here is the list of available methods.
+
 |Method | Description | Return Type
 --- | --- | ---
 **click()** |Click on button  | void
