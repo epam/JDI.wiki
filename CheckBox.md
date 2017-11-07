@@ -7,6 +7,9 @@ Example:
 
 JDI provides the following methods, which enable interactions with checkboxes:
 
+Here is the list of available methods.
+
+
 |Method | Description | Return Type
 --- | --- | ---
 **check()**| Set checkbox checked|void
