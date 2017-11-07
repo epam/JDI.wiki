@@ -5,6 +5,9 @@ Example:
 
 ![Link](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/links.png)
 
+Here is the list of available methods.
+
+
 |Method | Description | Return Type
 --- | --- | ---
 **click()**|Click on link |void
