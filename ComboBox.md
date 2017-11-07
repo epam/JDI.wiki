@@ -1,6 +1,9 @@
 **ComboBox** is a typical element of a user interface that enables users to choose one of several options. It may contain a combination of controls, such as sliders, text boxes, and drop-down lists. Its distinctive feature is presence of text-fields, usually above dropdowns, where users may manually input options kept in dropdowns.
 
-![ComboBox](https://epam-my.sharepoint.com/personal/taisiia_kozlova_epam_com/_layouts/15/guestaccess.aspx?docid=0c1a7c07e97f9494b85ae259c76e05343&authkey=AaB5ikdGa4Du5vmDhN9HBo0&expiration=2017-11-14T14%3A40%3A38.000Z&e=73ccf8fcffbc477fae83768548e06adc)
+Example:
+
+
+![ComboBox](https://github.com/epam/JDI/blob/master/TestApplications/Docs%20Images/combobox.png)
 
 Here is the list of available methods.
 
